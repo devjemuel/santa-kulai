@@ -1,9 +1,8 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- TODO: Set the document title to the name of your application -->
     <title>Santa's Naughty & Nice List</title>
     <meta name="description" content="Discover who's been naughty or nice this Christmas! Click to reveal magical transformations." />
     <meta name="author" content="Santa's Workshop" />
@@ -11,15 +10,109 @@
     <meta property="og:title" content="Santa's Naughty & Nice List" />
     <meta property="og:description" content="Discover who's been naughty or nice this Christmas! Click to reveal magical transformations." />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@Lovable" />
-    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    <link rel="stylesheet" href="styles.css" />
   </head>
 
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <!-- Background effects -->
+    <div class="bg-effects"></div>
+
+    <!-- Snowfall -->
+    <div id="snowfall" class="snowfall"></div>
+
+    <!-- Main content -->
+    <div class="container">
+      <!-- Header -->
+      <header>
+        <div class="header-decoration left">🎅</div>
+        <div class="header-decoration right">🦌</div>
+
+        <h1 class="main-title">Santa's Naughty & Nice List</h1>
+        <p class="subtitle">✨ Click a name to discover their Christmas fate! ✨</p>
+
+        <div class="header-divider">
+          <span>🎄</span>
+          <div class="line"></div>
+          <span class="star">⭐</span>
+          <div class="line"></div>
+          <span>🎄</span>
+        </div>
+      </header>
+
+      <!-- Lists -->
+      <div class="lists-container">
+        <!-- Nice List -->
+        <section class="list-section">
+          <div class="section-header nice">
+            <span class="icon">🌟</span>
+            <h2>Nice List</h2>
+            <span class="icon">🌟</span>
+          </div>
+
+          <div id="nice-cards" class="cards-grid"></div>
+
+          <div class="section-decoration">🍬</div>
+        </section>
+
+        <!-- Naughty List -->
+        <section class="list-section">
+          <div class="section-header naughty">
+            <span class="icon">🔥</span>
+            <h2>Naughty List</h2>
+            <span class="icon">🔥</span>
+          </div>
+
+          <div id="naughty-cards" class="cards-grid"></div>
+
+          <div class="section-decoration">🪨</div>
+        </section>
+      </div>
+
+      <!-- Footer -->
+      <footer>
+        <div class="footer-text">
+          <span>🎄</span>
+          <p>Made with love from the North Pole</p>
+          <span>🎄</span>
+        </div>
+        <p class="footer-message">Merry Christmas! 🎅🎁</p>
+      </footer>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal-overlay">
+      <div class="modal-backdrop"></div>
+      <div id="modal-box" class="modal nice">
+        <button class="close-btn" onclick="closeModal()">✕</button>
+
+        <div class="modal-lights">
+          <span style="animation-delay: 0s">🔴</span>
+          <span style="animation-delay: 0.2s">🟢</span>
+          <span style="animation-delay: 0.4s">🟡</span>
+          <span style="animation-delay: 0.6s">🔴</span>
+          <span style="animation-delay: 0.8s">🟢</span>
+        </div>
+
+        <div class="modal-content">
+          <div id="transformed-photo-container" class="transformed-photo nice">
+            <img id="transformed-img" src="" alt="Transformed" />
+            <div id="transformed-overlay" class="transformed-overlay nice"></div>
+          </div>
+
+          <h2 id="modal-person-name" class="modal-name nice"></h2>
+          <div id="modal-status" class="modal-status nice"></div>
+          <p id="modal-message" class="modal-message"></p>
+
+          <div id="modal-emojis" class="modal-emojis"></div>
+
+          <button id="modal-action-btn" class="modal-close-btn nice" onclick="closeModal()">
+            Merry Christmas! 🎄
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
   </body>
 </html>
