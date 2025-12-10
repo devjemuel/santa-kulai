@@ -38,6 +38,12 @@ const dataList = [
         type: 1,
         tags: 'katie',
     },
+    {
+        name: 'Elyanna Fiia',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3duNHg5ZHljcmgwYWV2aGd3cXZrZTFoc3B6eXZ1cDB3OWcwYW83cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QxSSrQxSKaFECD7ywx/giphy.gif',
+        type: 1,
+        tags: 'ely, elyanna, fiia, fia',
+    },
 
     // NAUGHTY -----------------
     {
@@ -123,6 +129,12 @@ const dataList = [
         photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NXkzcW1sOWVkN2RzbTA3NG5idTc1bHo4enBlNGx5YWo0eG5wdmtnaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2fbgqwZL9YSJO/giphy.gif',
         type: 2,
         tags: 'tobias, toby',
+    },
+    {
+        name: 'Yael Zane',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cnpraTV2ZDAzYXdyeDQ3b2dlNXphNHh4cG1pOWdpcjhnanQzYzhkeiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7mlqZloSBpvAVwRjJC/giphy.gif',
+        type: 2,
+        tags: 'yael, zane',
     },
 
 ];
