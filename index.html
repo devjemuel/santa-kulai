@@ -3,11 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Santa's Naughty & Nice List</title>
+    <title>Santa Kulai's Nice & Naughty List</title>
     <meta name="description" content="Discover who's been naughty or nice this Christmas! Click to reveal magical transformations." />
-    <meta name="author" content="Santa's Workshop" />
+    <meta name="author" content="Santa Kulai's Workshop" />
 
-    <meta property="og:title" content="Santa's Naughty & Nice List" />
+    <meta property="og:title" content="Santa Kulai's Nice & Naughty List" />
     <meta property="og:description" content="Discover who's been naughty or nice this Christmas! Click to reveal magical transformations." />
     <meta property="og:type" content="website" />
 
@@ -25,11 +25,15 @@
     <div class="container">
       <!-- Header -->
       <header>
-        <div class="header-decoration left">🎅</div>
-        <div class="header-decoration right">🦌</div>
+        <div class="header-decoration left">
+          <img src="public/assets/kulai-2-logo.png" alt="Santa Kulai's Naughty & Nice List Logo">
+        </div>
+        <div class="header-decoration right">
+          <img src="public/assets/kulai-sad-logo.png" alt="Santa Kulai's Nice & Naughty List Logo">
+        </div>
 
-        <h1 class="main-title">Santa's Naughty & Nice List</h1>
-        <p class="subtitle">✨ Click a name to discover their Christmas fate! ✨</p>
+        <h1 class="main-title">Santa Kulai's Nice & Naughty List</h1>
+        <p class="subtitle">✨ Search a name to discover their Christmas fate! ✨</p>
 
         <div class="header-divider">
           <span>🎄</span>
@@ -40,79 +44,56 @@
         </div>
       </header>
 
-      <!-- Lists -->
-      <div class="lists-container">
-        <!-- Nice List -->
-        <section class="list-section">
-          <div class="section-header nice">
-            <span class="icon">🌟</span>
-            <h2>Nice List</h2>
-            <span class="icon">🌟</span>
-          </div>
+      <div class="search-container">  
 
-          <div id="nice-cards" class="cards-grid"></div>
+        <input
+          id="searchInput"
+          type="text"
+          class="search-input"
+          autofocus="true"
+          onkeydown="search()">
+        
 
-          <div class="section-decoration">🍬</div>
-        </section>
-
-        <!-- Naughty List -->
-        <section class="list-section">
-          <div class="section-header naughty">
-            <span class="icon">🔥</span>
-            <h2>Naughty List</h2>
-            <span class="icon">🔥</span>
-          </div>
-
-          <div id="naughty-cards" class="cards-grid"></div>
-
-          <div class="section-decoration">🪨</div>
-        </section>
       </div>
+
+      <div id="resultContainer" class="result-container hidden">
+
+        <div id="resultPhotoContainer" class="result-photo">
+            <img id="resultPhoto" src=""  />
+
+            <div id="resultOverlay" class="result-overlay"></div>
+        </div>
+
+        <h2 id="resultName" class="result-name"></h2>
+
+        <p id="resultStatus" class="result-status"></p>
+
+        <p id="resultMessage" class="result-message"></p>
+
+        <div id="resultEmojis" class="result-emojis"></div>
+
+      </div>
+
+      <div id="notFoundContainer" class="result-not-found hidden">
+        <h2>
+          Sorry, "<span id="searchKeyword"></span>" is not on Santa Kulai's list.
+        </h2>
+        <img id="notFoundImg" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXUxb3VjOXJzZWl2Zjhjc2M0MjQ4cDg3MmVubHJsdzg5ajMxaDI5MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/W5BEJhGGtnmh33U269/giphy.gif" alt="" class="result-not-found">
+      </div>
+
 
       <!-- Footer -->
       <footer>
         <div class="footer-text">
           <span>🎄</span>
-          <p>Made with love from the North Pole</p>
+          <p>Made with love by <a href="https://www.scope88.com" target="new" style="color: lightblue">Scope88</a></p>
           <span>🎄</span>
         </div>
         <p class="footer-message">Merry Christmas! 🎅🎁</p>
       </footer>
     </div>
 
-    <!-- Modal -->
-    <div id="modal" class="modal-overlay">
-      <div class="modal-backdrop"></div>
-      <div id="modal-box" class="modal nice">
-        <button class="close-btn" onclick="closeModal()">✕</button>
-
-        <div class="modal-lights">
-          <span style="animation-delay: 0s">🔴</span>
-          <span style="animation-delay: 0.2s">🟢</span>
-          <span style="animation-delay: 0.4s">🟡</span>
-          <span style="animation-delay: 0.6s">🔴</span>
-          <span style="animation-delay: 0.8s">🟢</span>
-        </div>
-
-        <div class="modal-content">
-          <div id="transformed-photo-container" class="transformed-photo nice">
-            <img id="transformed-img" src="" alt="Transformed" />
-            <div id="transformed-overlay" class="transformed-overlay nice"></div>
-          </div>
-
-          <h2 id="modal-person-name" class="modal-name nice"></h2>
-          <div id="modal-status" class="modal-status nice"></div>
-          <p id="modal-message" class="modal-message"></p>
-
-          <div id="modal-emojis" class="modal-emojis"></div>
-
-          <button id="modal-action-btn" class="modal-close-btn nice" onclick="closeModal()">
-            Merry Christmas! 🎄
-          </button>
-        </div>
-      </div>
-    </div>
-
+    
     <script src="public/script.js"></script>
   </body>
 </html>

@@ -1,44 +1,148 @@
-// Christmas Data
-const niceList = [
-  {
-    id: 1,
-    name: "Emma Joy",
-    photo: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300&h=300&fit=crop&crop=face",
-    transformedPhoto: "public/assets/angel-transform-1.png",
-  },
-  {
-    id: 2,
-    name: "Oliver Bright",
-    photo: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face",
-    transformedPhoto: "public/assets/angel-transform-2.png",
-  },
-  {
-    id: 3,
-    name: "Sophie Grace",
-    photo: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=300&fit=crop&crop=face",
-    transformedPhoto: "public/assets/angel-transform-3.png",
-  },
+const dataList = [
+    {
+        name: 'Charlene Duenas',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM29zdGJmeXhrbmdsa2VqejhkcmlueGQxYWJuYXUxdXV1dnZzeGdiMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NvO2pNiC0lgafUOYu3/giphy.gif',
+        type: 1,
+        tags: 'charlene, cha, duenas',
+    },
+    {
+        name: 'Leofer Dela Cruz',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3eW12a2JoYTdqeHQ5MTdzb3F2a3Z6NGoycGE4d2N1ZnB6Zm9uNTY1biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Fy8md4ubM7vVSjJ1SA/giphy.gif',
+        type: 2,
+        tags: 'leofer, delacruz, cruz, leo'
+    },
+    {
+        name: 'Jemuel Acuna',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3b2cxdGg2OGxrOWN6bDJ3Y2RnbHZ5bTgxMmI1ZWNjZXAxYmt3d2RqdiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8m4R4pvViWtRzbloJ1/giphy.gif',
+        type: 2,
+        tags: 'jem, jemuel, acuna',
+    },
+    {
+        name: 'Kulai Pineda',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3enlyMmk3cTAxOTQwdnNxNGFzZjh0dDR5c2FpdXoyenk4bDF0MnIyeSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l41lVsYDBC0UVQJCE/giphy.gif',
+        type: 2,
+        tags: 'kulai, gab, gabriel, pineda',
+    },
+
+    // NICE -------------------
+
+    {
+        name: 'Elias',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3eW42ZWVnN255NnRrNzFpZ2UxdTZzbTBvbWc5ZnE3c2c3eHc4bTh3ZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Xw6yFn7frR3Y4/giphy.gif',
+        type: 1,
+        tags: 'elias',
+    },
+    {
+        name: 'Katie',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3c3cyemxibXNlenRzdGFqNDVkZmVubjg3aWJvamE5N3p1dDBpMDM3bCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6zI0KUEik37Jm/giphy.gif',
+        type: 1,
+        tags: 'katie',
+    },
+
+    // NAUGHTY -----------------
+    {
+        name: 'Story',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3aHc5ZTUzOTNmcG51dTAzdXpwOHBxMzFocXo4eWVzemIyMHlzNDMyNSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8pMS5BXOUVZyo/giphy.gif',
+        type: 2,
+        tags: 'story, storya',
+    },
+    {
+        name: 'Chance',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3b25uMzk2ZXYweG5oYzdwNXpmY2x2bmR5NGZxOHppd2w2Y29hNDJncSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/L0mL3oDfLol2z6KcmR/giphy.gif',
+        type: 2,
+        tags: 'chance',
+    },
+    {
+        name: 'Annika',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHJ0Z2JrcjVobmsya2h5d3R2NHJzNGt2OWZpank1enVpb2c1YzM4ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/SWoXEoE1lA0uSQcF1h/giphy.gif',
+        type: 2,
+        tags: 'annika, ann, ica, ika',
+    },
+    {
+        name: 'Weston',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHJ0Z2JrcjVobmsya2h5d3R2NHJzNGt2OWZpank1enVpb2c1YzM4ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/gj0QdZ9FgqGhOBNlFS/giphy.gif',
+        type: 2,
+        tags: 'weston',
+    },
+    {
+        name: 'Thomas',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHJ0Z2JrcjVobmsya2h5d3R2NHJzNGt2OWZpank1enVpb2c1YzM4ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/LLHkw7UnvY3Kw/giphy.gif',
+        type: 2,
+        tags: 'thomas',
+    },
+    {
+        name: 'Kidlat',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bTk2MzZnZnhqd2tya2N0YmUwc2JyMjhpeXl3dTI5NW1nMGk4aHUzNSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1AjUYHTwbRYzVHQM3x/giphy.gif',
+        type: 2,
+        tags: 'kidlat',
+    },
+    {
+        name: 'Liam',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMzFsMGFidnkya2N0aWJ0Y3JlOXdiOHpib3E1enl4cXJhcTVqbmpkYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o7qE2VAxuXWeyvJIY/giphy.gif',
+        type: 2,
+        tags: 'liam',
+    },
+    {
+        name: 'Klendrea',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3aWZ4aW5sZzhqdWFvdWRiOThoMDQzYm9hYmxoNzMzajlxZHI5YzZnaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xTiN0CNHgoRf1Ha7CM/giphy.gif',
+        type: 2,
+        tags: 'klendrea, km',
+    },
+    {
+        name: 'Mase',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bjB0eDl1eWlhbW14M3RxZ3M3aWg4OWcwazlhMjAyaTY1dnJjOTloaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Vad3twNgoVnI4/giphy.gif',
+        type: 2,
+        tags: 'mase',
+    },
+    {
+        name: 'Eliana',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGFva212MGU2eTFwY3MxdHdpZGpucWYza215eWxwcHU4dnN1OGNoZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l4FGr3nzq5u0m02vm/giphy.gif',
+        type: 2,
+        tags: 'eliana',
+    },
+    {
+        name: 'Leonne',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3aWZnaWxtYWNvNGd5bmVtdndhMHE5NnFzaTgwOW9wc2xidzRqZDR5aSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3rgXByB0tbT7oXK7Xq/giphy.gif',
+        type: 2,
+        tags: 'leonne, leonne',
+    },
+    {
+        name: 'Nana',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGFva212MGU2eTFwY3MxdHdpZGpucWYza215eWxwcHU4dnN1OGNoZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/1nfwnYf5Uz7hzhYof8/giphy.gif',
+        type: 2,
+        tags: 'nana',
+    },
+    {
+        name: 'Max',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dGs5bDZhZDcyaDMyMDVpMWZiY3B0Z20wMDlyNWVvaHNwYzgxMDltdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/t3sZxY5zS5B0z5zMIz/giphy.gif',
+        type: 2,
+        tags: 'max',
+    },
+    {
+        name: 'Tobias',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NXkzcW1sOWVkN2RzbTA3NG5idTc1bHo4enBlNGx5YWo0eG5wdmtnaSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2fbgqwZL9YSJO/giphy.gif',
+        type: 2,
+        tags: 'tobias, toby',
+    },
+
 ];
 
-const naughtyList = [
-  {
-    id: 4,
-    name: "Max Mischief",
-    photo: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&h=300&fit=crop&crop=face",
-    transformedPhoto: "public/assets/monster-transform-1.png",
-  },
-  {
-    id: 5,
-    name: "Ivy Trouble",
-    photo: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=300&h=300&fit=crop&crop=face",
-    transformedPhoto: "public/assets/monster-transform-2.png",
-  },
-  {
-    id: 6,
-    name: "Jake Chaos",
-    photo: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&crop=face",
-    transformedPhoto: "public/assets/monster-transform-3.png",
-  },
+const notFoundLinks = [
+    'https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHlwN3d1Yno0bjNiYWdiYjl1NXVyeTlvZGltMDY1Y2NhYWF3d2h1eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/u3gf4Punya5uj8lFmB/giphy.gif',
+    'https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTAxcHRqbDNzNTE4Y2xlYzl5b3U1eG85cTB4c2RzdzZlcGdmcmhyOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/CoND5j6Bn1QZUgm1xX/giphy.gif',
+    'https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHBoODJ2cTVpNmgyYjZtOTZ0MHA2OTBjMHJ1NmRsYXFsMm83MXFsbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RsWLR0UrPYe9koaNDj/giphy.gif',
+    'https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnMzYWFhYXowZXAybnRzZ2NqeWRxNDJ4M2Y1OWs0d2lid3h0MWt4bSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ahZZZZFGLGhvq/giphy.gif',
+    'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ZXR2bjNqamxwZmU3MG5rbWJncHdsYWlxa2p3OW1ldTJnYjU2eXNqYiZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/iSQPBkSVMZuhTceHtO/giphy.gif',
+    'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ZXBhY2NxYzBoZ3o1cTZkZnZ2dGJ6aGJsZWFzY244bXNrZ2c4cjFhayZlcD12MV9naWZzX3RyZW5kaW5nJmN0PWc/g8CbAQWQI1Frq/giphy.gif',
+    'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTF4YTRnOHRhejgwcmMzZmpodTFnYnJhNW1qbGsyMGFzNTdyYjVsdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/aFTt8wvDtqKCQ/giphy.gif',
+    'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cWNiYjQ4NmI2NW5xNzZqZHI0NHBwOHZocmFlcms2MW54ZzRibWlqYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/e7CD41ekE5ZUSgTnkn/giphy.gif',
+    'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ZDZjMGNydWxlcXR4YXB6NWd0bXhtcndhc3VlZnVpczkzYTg5MmNpbCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/2gG2xiMTtFwsg/giphy.gif',
+    'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dHdzeWplNzViYmtubzYyeGU0OGMxZTl5ZXFvOGk1anR5bzNjaDBrMyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xL7PDV9frcudO/giphy.gif',
+    'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y3ZobDU4ZndyZGMzdzM4eWRpOTl6YjVza2w0bW4weXl2bTU1OHA1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/K72cKlnwNPUHvXxoNt/giphy.gif',
+    'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3Y3ZobDU4ZndyZGMzdzM4eWRpOTl6YjVza2w0bW4weXl2bTU1OHA1ZCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/AsKkJB6JbFGiQ/giphy.gif',
+    'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bmR6YjdtdzY0cXB4OHh0aDhtc2Jia2YwMnh1anFlb21peWZ1Z2szYSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/31wVvW0sOur7O/giphy.gif',
+    'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHY2azl0bGt0end5ejF5Ym4zbnNsdWFiamExbXphZTA4NGpsNm40MSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/MvZJtkjJN81Cgx2X9F/giphy.gif',
+    'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHY2azl0bGt0end5ejF5Ym4zbnNsdWFiamExbXphZTA4NGpsNm40MSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/q1F1CbIYpNyJ8sPrwx/giphy.gif'
 ];
 
 const niceMessages = [
@@ -56,6 +160,11 @@ const naughtyMessages = [
   "Better luck next year!",
   "Santa saw everything! 👀",
 ];
+
+const niceEmojis = ['👼', '✨', '🎁', '✨', '👼'];
+const naughtyEmojis = ['😈', '🔥', '🪨', '🔥', '😈'];
+
+let eventTimer = null;
 
 // Generate snowflakes
 function createSnowfall() {
@@ -75,117 +184,137 @@ function createSnowfall() {
   }
 }
 
-// Create person card HTML
-function createPersonCard(person, type, delay) {
-  const isNice = type === 'nice';
-  
-  return `
-    <div class="person-card ${type}" onclick="openModal(${person.id}, '${type}')" style="animation-delay: ${delay}s">
-      <div class="card-inner">
-        <div class="card-decoration top-right">${isNice ? '⭐' : '🔥'}</div>
-        <div class="card-decoration bottom-left">${isNice ? '🎄' : '👹'}</div>
-        
-        <div class="photo-container ${type}">
-          <img src="${person.photo}" alt="${person.name}">
-          <div class="photo-overlay ${type}"></div>
-        </div>
-        
-        <h3 class="card-name">${person.name}</h3>
-        
-        <div class="status-badge ${type}">
-          ${isNice ? '✨ Nice' : '💀 Naughty'}
-        </div>
-        
-        <p class="click-hint">Click to reveal fate!</p>
-      </div>
-    </div>
-  `;
-}
-
-// Render all cards
-function renderCards() {
-  const niceCardsContainer = document.getElementById('nice-cards');
-  const naughtyCardsContainer = document.getElementById('naughty-cards');
-
-  niceList.forEach((person, index) => {
-    niceCardsContainer.innerHTML += createPersonCard(person, 'nice', index * 0.1);
-  });
-
-  naughtyList.forEach((person, index) => {
-    naughtyCardsContainer.innerHTML += createPersonCard(person, 'naughty', index * 0.1 + 0.3);
-  });
-}
-
-// Get random message
 function getRandomMessage(type) {
-  const messages = type === 'nice' ? niceMessages : naughtyMessages;
+  const messages = type === 1 ? niceMessages : naughtyMessages;
   return messages[Math.floor(Math.random() * messages.length)];
 }
 
-// Open modal
-function openModal(personId, type) {
-  const list = type === 'nice' ? niceList : naughtyList;
-  const person = list.find(p => p.id === personId);
-  
-  if (!person) return;
+function fadeIn(elementId, duration) {
+    const element = document.getElementById(elementId);
+    let opacity = 0;
+    const interval = 10; // Milliseconds per step
+    const steps = duration / interval;
+    const opacityIncrement = 1 / steps;
 
-  const modal = document.getElementById('modal');
-  const isNice = type === 'nice';
+    element.style.opacity = 0; // Ensure initial state is hidden
+    // element.style.display = 'block'; // Make sure element is visible
 
-  // Update modal content
-  document.getElementById('modal-box').className = `modal ${type}`;
-  document.getElementById('transformed-photo-container').className = `transformed-photo ${type}`;
-  document.getElementById('transformed-img').src = person.transformedPhoto;
-  document.getElementById('transformed-overlay').className = `transformed-overlay ${type}`;
-  document.getElementById('modal-person-name').className = `modal-name ${type}`;
-  document.getElementById('modal-person-name').textContent = person.name;
-  document.getElementById('modal-status').className = `modal-status ${type}`;
-  document.getElementById('modal-status').textContent = isNice ? '🌟 NICE LIST 🌟' : '🔥 NAUGHTY LIST 🔥';
-  document.getElementById('modal-message').textContent = getRandomMessage(type);
-  
-  // Update emojis
-  const emojis = isNice 
-    ? ['👼', '✨', '🎁', '✨', '👼'] 
-    : ['😈', '🔥', '🪨', '🔥', '😈'];
-  
-  const emojisContainer = document.getElementById('modal-emojis');
-  emojisContainer.innerHTML = emojis.map((emoji, i) => 
-    `<span style="animation-delay: ${i * 0.2}s">${emoji}</span>`
-  ).join('');
-
-  // Update close button
-  const closeBtn = document.getElementById('modal-action-btn');
-  closeBtn.className = `modal-close-btn ${type}`;
-  closeBtn.textContent = isNice ? 'Merry Christmas! 🎄' : 'Better Luck Next Year!';
-
-  // Show modal
-  modal.classList.add('active');
-  document.body.style.overflow = 'hidden';
+    const fadeInterval = setInterval(() => {
+        if (opacity < 1) {
+            opacity += opacityIncrement;
+            element.style.opacity = opacity;
+        } else {
+            clearInterval(fadeInterval);
+            element.style.opacity = 1; // Ensure final state is fully opaque
+        }
+    }, interval);
 }
 
-// Close modal
-function closeModal() {
-  const modal = document.getElementById('modal');
-  modal.classList.remove('active');
-  document.body.style.overflow = '';
+
+function search()
+{
+    clearTimeout(eventTimer);
+
+    eventTimer = setTimeout(() =>
+    {
+        let keyword = document.getElementById('searchInput').value;
+            keyword = keyword.trim();
+            keyword = keyword.toLowerCase();
+        
+        let selected = dataList.find(row => row.tags.toLowerCase().includes(keyword));
+
+        if (selected)
+        {
+            toggleContainer('result');
+
+            let resultPhotoContainer = document.getElementById('resultPhotoContainer');
+                addClass(resultPhotoContainer, selected.type);
+                fadeIn('resultPhotoContainer', 1000);
+
+            let resultPhoto = document.getElementById('resultPhoto');
+                resultPhoto.src = selected.photo;
+
+            let resultOverlay = document.getElementById('resultOverlay');
+                addClass(resultOverlay, selected.type);
+
+            let resultName = document.getElementById('resultName');
+                resultName.innerText = selected.name;
+                addClass(resultName, selected.type);
+
+            let resultStatus = document.getElementById('resultStatus');
+                resultStatus.innerText = selected.type == 1 ? `🌟 NICE LIST 🌟`: `🔥 NAUGHTY LIST 🔥`;
+                addClass(resultStatus, selected.type);
+
+            let resultMessage = document.getElementById('resultMessage');
+                resultMessage.innerText = getRandomMessage(selected.type);
+
+            let resultEmojis = document.getElementById('resultEmojis');
+                resultEmojis.innerHTML = selected.type == 1
+                    ? niceEmojis.map((emoji, index) => 
+                        `<span style="animation-delay: ${index * 0.2}s">${emoji}</span>`
+                     ).join('')
+                    : naughtyEmojis.map((emoji, index) => 
+                        `<span style="animation-delay: ${index * 0.2}s">${emoji}</span>`
+                     ).join('');
+        }
+        else
+        {
+            toggleContainer('notFound');
+
+            fadeIn('notFoundContainer', 1000);
+
+            let notFoundImg = document.getElementById('notFoundImg');
+                notFoundImg.src = notFoundLinks[Math.floor(Math.random() * 14)];
+
+            let searchKeyword = document.getElementById('searchKeyword');
+                searchKeyword.innerText = document.getElementById('searchInput').value;
+        }
+        
+        window.scrollTo({
+            top: 380,
+            left: 0,
+            behavior: "smooth",
+        });
+        
+        
+    }, 750);
 }
 
-// Close modal on backdrop click
+function toggleContainer(name)
+{
+    let resultContainer = document.getElementById('resultContainer');
+    let notFoundContainer = document.getElementById('notFoundContainer');
+
+    if (name == 'result')
+    {
+        resultContainer.classList.remove('hidden');
+        notFoundContainer.classList.add('hidden');
+    }
+
+    else
+    {
+        notFoundContainer.classList.remove('hidden');
+        resultContainer.classList.add('hidden');
+    }
+}
+
+function addClass(element, type)
+{
+    if (type == 1) // `nice` class name
+    {
+        element.classList.remove('naughty');
+    }
+    else
+    {
+        element.classList.remove('nice');
+    }
+
+    element.classList.add(type == 1 ? 'nice': 'naughty');
+}
+
+
+
+
 document.addEventListener('DOMContentLoaded', () => {
   createSnowfall();
-  renderCards();
-
-  const modal = document.getElementById('modal');
-  modal.addEventListener('click', (e) => {
-    if (e.target === modal || e.target.classList.contains('modal-backdrop')) {
-      closeModal();
-    }
-  });
-
-  // Close on escape key
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      closeModal();
-    }
-  });
 });
