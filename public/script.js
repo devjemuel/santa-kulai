@@ -1,15 +1,15 @@
 const dataList = [
     {
-        name: 'Charlene Duenas',
-        photo: 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM29zdGJmeXhrbmdsa2VqejhkcmlueGQxYWJuYXUxdXV1dnZzeGdiMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NvO2pNiC0lgafUOYu3/giphy.gif',
-        type: 1,
-        tags: 'charlene, cha, duenas',
-    },
-    {
         name: 'Leofer Dela Cruz',
         photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3eW12a2JoYTdqeHQ5MTdzb3F2a3Z6NGoycGE4d2N1ZnB6Zm9uNTY1biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Fy8md4ubM7vVSjJ1SA/giphy.gif',
         type: 2,
         tags: 'leofer, delacruz, cruz, leo'
+    },
+    {
+        name: 'Charlene Duenas',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM29zdGJmeXhrbmdsa2VqejhkcmlueGQxYWJuYXUxdXV1dnZzeGdiMSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/NvO2pNiC0lgafUOYu3/giphy.gif',
+        type: 1,
+        tags: 'charlene, cha, duenas',
     },
     {
         name: 'Jemuel Acuna',
@@ -135,6 +135,36 @@ const dataList = [
         photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3cnpraTV2ZDAzYXdyeDQ3b2dlNXphNHh4cG1pOWdpcjhnanQzYzhkeiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/7mlqZloSBpvAVwRjJC/giphy.gif',
         type: 2,
         tags: 'yael, zane',
+    },
+    {
+        name: 'Kelsey',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3dmNybmViMjlnc3F0MnY4YzF5bzlmOTgzY3pkNGxsc2dkd3BtYTdlYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CNvOjgJP7BNnANJ8J2/giphy.gif',
+        type: 2,
+        tags: 'kelsey',
+    },
+    {
+        name: 'Adam',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ZXZscnJneTJnZ2E0dWJqcXRieG9wdjVjdnIzdWlkamc0a3BkN3J0NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cRghuMi5yzsF7hkV70/giphy.gif',
+        type: 2,
+        tags: 'adam',
+    },
+    {
+        name: 'Andrei',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMGFtZ3R1eWluZGRjaWVuYWxqbnlzNjg5MnNucWJmYnQzMjE1Zng5ZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/10AmJ6TIlbYxAk/giphy.gif',
+        type: 2,
+        tags: 'andrei',
+    },
+    {
+        name: 'Kelly',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3NGJ5M2Vja3pmdXI0a21mcGg2ZDdpZWQ0a3NtNmM0aWNsdmxyaWd3dSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/87gGqpYVJNmcuKiKTl/giphy.gif',
+        type: 2,
+        tags: 'kelly',
+    },
+    {
+        name: 'Chloe',
+        photo: 'https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3N3oza3VrOWVoN3Rud2xseW1uZnkyb2luemFzMmpzcmF4d29jMmFreiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QBG6yqrb6xWnPDz8AE/giphy.gif',
+        type: 2,
+        tags: 'chloe, chloe mariz',
     },
 
 ];
