@@ -2,98 +2,88 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
     <title>Santa Kulai's Nice & Naughty List</title>
-    <meta name="description" content="Discover who's been naughty or nice this Christmas! Click to reveal magical transformations." />
+    <meta name="description" content="Santa Kulai reveals who's been naughty or nice this Christmas!" />
     <meta name="author" content="Santa Kulai's Workshop" />
 
     <meta property="og:title" content="Santa Kulai's Nice & Naughty List" />
-    <meta property="og:description" content="Discover who's been naughty or nice this Christmas! Click to reveal magical transformations." />
+    <meta property="og:description" content="Santa Kulai reveals who's been naughty or nice this Christmas!" />
     <meta property="og:type" content="website" />
 
     <link rel="stylesheet" href="public/styles.css" />
   </head>
 
   <body>
-    <!-- Background effects -->
-    <div class="bg-effects"></div>
-
     <!-- Snowfall -->
     <div id="snowfall" class="snowfall"></div>
 
-    <!-- Main content -->
-    <div class="container">
-      <!-- Header -->
-      <header>
-        <div class="header-decoration left">
-          <img src="public/assets/kulai-2-logo.png" alt="Santa Kulai's Naughty & Nice List Logo">
+    <!-- Audio -->
+    <audio id="bgMusic" loop preload="auto">
+      <source src="public/audio/christmas-bg.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- Music toggle -->
+    <button id="musicToggle" class="music-toggle" aria-label="Toggle music">
+      <span class="music-icon">🔇</span>
+    </button>
+
+    <!-- Navigation arrows -->
+    <button id="navLeft" class="nav-arrow nav-left" aria-label="Previous">‹</button>
+    <button id="navRight" class="nav-arrow nav-right" aria-label="Next">›</button>
+
+    <!-- Scene dots indicator -->
+    <div id="sceneDots" class="scene-dots"></div>
+
+    <!-- Scene container -->
+    <div id="sceneContainer" class="scene-container">
+
+      <!-- Scene 1: Santa Greeting -->
+      <div class="scene active" data-scene="intro-1">
+        <div class="scene-content">
+          <img src="public/images/santa.png" alt="Santa Kulai" class="santa-img bounce-in" />
+          <div class="speech-bubble">
+            <p class="typewriter" data-text="Ho ho ho! Merry Christmas!"></p>
+            <p class="typewriter" data-text="I wonder who are in my Nice and Naughty List?" data-delay="2000"></p>
+          </div>
         </div>
-        <div class="header-decoration right">
-          <img src="public/assets/kulai-sad-logo.png" alt="Santa Kulai's Nice & Naughty List Logo">
-        </div>
-
-        <h1 class="main-title">Santa Kulai's Nice & Naughty List</h1>
-        <p class="subtitle">✨ Search a name to discover their Christmas fate! ✨</p>
-
-        <div class="header-divider">
-          <span>🎄</span>
-          <div class="line"></div>
-          <span class="star">⭐</span>
-          <div class="line"></div>
-          <span>🎄</span>
-        </div>
-      </header>
-
-      <div class="search-container">  
-
-        <input
-          id="searchInput"
-          type="text"
-          class="search-input"
-          autofocus="true"
-          onkeydown="search()">
-        
-
       </div>
 
-      <div id="resultContainer" class="result-container hidden">
-
-        <div id="resultPhotoContainer" class="result-photo">
-            <img id="resultPhoto" src=""  />
-
-            <div id="resultOverlay" class="result-overlay"></div>
+      <!-- Scene 2: Are You Ready? -->
+      <div class="scene" data-scene="intro-2">
+        <div class="scene-content">
+          <img src="public/images/santa.png" alt="Santa Kulai" class="santa-img bounce-in" />
+          <div class="speech-bubble">
+            <p class="typewriter" data-text="Are you ready?"></p>
+          </div>
         </div>
-
-        <h2 id="resultName" class="result-name"></h2>
-
-        <p id="resultStatus" class="result-status"></p>
-
-        <p id="resultMessage" class="result-message"></p>
-
-        <div id="resultEmojis" class="result-emojis"></div>
-
       </div>
 
-      <div id="notFoundContainer" class="result-not-found hidden">
-        <h2>
-          Sorry, "<span id="searchKeyword"></span>" is not on Santa Kulai's list.
-        </h2>
-        <img id="notFoundImg" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXUxb3VjOXJzZWl2Zjhjc2M0MjQ4cDg3MmVubHJsdzg5ajMxaDI5MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/W5BEJhGGtnmh33U269/giphy.gif" alt="" class="result-not-found">
+      <!-- Kid scenes will be injected by JS -->
+
+      <!-- Closing scene -->
+      <div class="scene" data-scene="closing">
+        <div class="scene-content">
+          <img src="public/images/santa.png" alt="Santa Kulai" class="santa-img bounce-in" />
+          <div class="speech-bubble">
+            <p class="typewriter" data-text="That's everyone on my list!"></p>
+            <p class="typewriter" data-text="Merry Christmas to all! Ho ho ho!" data-delay="2000"></p>
+          </div>
+          <button id="replayBtn" class="replay-btn">🔄 Watch Again</button>
+        </div>
       </div>
 
-
-      <!-- Footer -->
-      <footer>
-        <div class="footer-text">
-          <span>🎄</span>
-          <p>Made with love by <a href="https://www.scope88.com" target="new" style="color: lightblue">Scope88</a></p>
-          <span>🎄</span>
-        </div>
-        <p class="footer-message">Merry Christmas! 🎅🎁</p>
-      </footer>
     </div>
 
-    
+    <!-- Footer -->
+    <footer>
+      <div class="footer-text">
+        <span>🎄</span>
+        <p>Made with love by <a href="https://www.scope88.com" target="_blank" style="color: lightblue">Scope88</a></p>
+        <span>🎄</span>
+      </div>
+    </footer>
+
     <script src="public/script.js"></script>
   </body>
 </html>
