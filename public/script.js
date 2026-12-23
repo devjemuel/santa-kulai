@@ -12,7 +12,7 @@ const kids = [
   { name: 'Anikka Victoria Devilla', photo: 'public/images/new-kids/anikka.jpg', type: 'naughty' },
   { name: 'Katrina Lucia Pineda', photo: 'public/images/new-kids/katrina.jpg', type: 'naughty' },
   { name: 'Rafael Weston Devilla', photo: 'public/images/new-kids/weston.jpg', type: 'naughty' },
-  { name: 'Thomas George Pineda', photo: 'public/images/new-kids/thomas.jpg', type: 'naughty' },
+  { name: 'Thomas George Pineda', photo: 'public/images/new-kids/thomas.png', type: 'naughty' },
   { name: 'Tobias Rafael De Leon', photo: 'public/images/new-kids/tobias.jpg', type: 'naughty' },
   { name: 'Elias Levi De Leon', photo: 'public/images/new-kids/elias.jpg', type: 'naughty' },
   { name: 'Liam Gabriel De Leon', photo: 'public/images/new-kids/liam.jpg', type: 'naughty' },
