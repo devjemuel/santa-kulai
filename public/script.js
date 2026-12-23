@@ -60,8 +60,8 @@ function shuffle(array) {
 function preloadImages() {
   const urls = [
     'public/images/santa.png',
-    'public/images/santa-happy.png',
-    'public/images/santa-sad.png',
+    'public/images/santa-happy-1.png',
+    'public/images/santa-sad-1.png',
     PLACEHOLDER_PHOTO,
   ];
   kids.forEach(k => {
@@ -225,8 +225,8 @@ function buildKidScenes() {
     scene.setAttribute('data-kid-index', index);
 
     const kulaiImg = kid.type === 'nice'
-      ? 'public/images/santa-happy.png'
-      : 'public/images/santa-sad.png';
+      ? 'public/images/santa-happy-1.png'
+      : 'public/images/santa-sad-1.png';
 
     const kidPhoto = kid.photo || PLACEHOLDER_PHOTO;
     const revealGif = getRandomGif(kid.type);
