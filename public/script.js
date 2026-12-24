@@ -20,6 +20,7 @@ const kids = [
   { name: 'Kidlat Iñigo De Leon', photo: 'public/images/new-kids/kidlat.jpg', type: 'naughty' },
   { name: 'Gab Lorenzana', photo: 'public/images/new-kids/gab.jpg', type: 'naughty' },
   { name: 'Nadia Dorothy Ramos', photo: 'public/images/new-kids/nadia.jpg', type: 'naughty' },
+  { name: 'Chance Duenas', photo: 'public/images/new-kids/chance.jpg', type: 'naughty' },
 ];
 
 // Funny GIFs for the reveal
